@@ -1,0 +1,73 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px ;
+}
+.left{
+  transform: rotate(-25deg);
+}
+.right{
+  transform: rotate(25deg);
+}
+
+#loading-container{
+  display: grid;
+  place-items: center;
+  width: 250px;
+  height: 250px;
+}
+img{
+  width: 40px;
+  opacity: 0.2;
+  transition: opacity 1.5s ease;
+}
+@keyframes huellasFade{
+  0%,100%{
+    opacity: 0.2;
+  }
+  50%{
+    opacity: 1;
+  }
+}
+#first .left {
+  animation: huellasFade 3s infinite;
+  animation-delay: 0s;
+}
+
+#first .right {
+  animation: huellasFade 3s infinite;
+  animation-delay: 0.5s;
+}
+
+#second .left {
+  animation: huellasFade 3s infinite;
+  animation-delay: 1s;
+}
+
+#second .right {
+  animation: huellasFade 3s infinite;
+  animation-delay: 1.5s;
+}
+
+#third .left {
+  animation: huellasFade 3s infinite;
+  animation-delay: 2s;
+}
+
+#third .right {
+  animation: huellasFade 3s infinite;
+  animation-delay: 2.5s;
+}
